@@ -1,0 +1,1 @@
+course://web.backend?name="Pavlo Pihotskay"&group="ФЕП-22с"&subgroup="Підгрупа 1"#pavlopikhotskay
